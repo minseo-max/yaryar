@@ -14,21 +14,21 @@ export type Activity = {
 export const sampleActivities: Activity[] = [
   {
     id: "3",
-    title: "동아리 발표 준비 모임",
+    title: "꿀잠",
     date: "2026-11-05",
     category: "모임",
     memo: "발표 순서를 정하고 자료를 나눠 맡았다.",
   },
   {
     id: "2",
-    title: "저녁 달리기 3km",
+    title: "맛있는 밥",
     date: "2026-11-03",
     category: "운동",
     memo: "강변을 한 바퀴 돌았다. 끝나고 스트레칭 10분.",
   },
   {
     id: "1",
-    title: "자격증 필기 공부 2시간",
+    title: "새로운 아이디어 발생",
     date: "2026-11-02",
     category: "공부",
     memo: "3단원 문제를 풀었다. 틀린 다섯 문제는 내일 다시 본다.",
