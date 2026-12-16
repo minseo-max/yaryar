@@ -42,3 +42,6 @@ next-env.d.ts
 
 # 미리 보기 설정 — 컴퓨터마다 달라서 저장점에 담지 않음
 .claude/launch.json
+
+# Claude Code 로컬 설정 — 개인 권한 설정이라 올리지 않음
+.claude/settings.local.json
